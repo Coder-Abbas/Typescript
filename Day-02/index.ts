@@ -265,3 +265,98 @@ let check: checked = true;
 check = "This is a string";
 check = 1234;
 
+// Now and &
+
+type checked2 = boolean & string & number;
+
+// This will cause an error because a value cannot be of type boolean, string, and number at the same time
+// let check2: checked2 = true; // Error
+// let check3: checked2 = "This is a string"; //Error
+// let check4: checked2 = 1234; //  Error
+
+// it can be only one type at a time and it will give the error if we try to use the other types as well.
+
+
+
+/*
+
+What are Interfaces?
+Meaning: Object structure.
+
+An Interface defines the structure of an object using the interface keyword.
+
+It tells us which properties an object must have.
+*/
+
+
+
+
+interface person {
+  name: string;
+  age: number;
+  email: string;
+  address: string;
+}
+
+const Person: person ={
+    name: "Abbas",
+    age: 20,
+    email: "soomromuhammadabbas671@gmail.com",
+    address: "Pakistan"
+}
+
+//The main purpose is the same: defining the structure of an object.
+
+// Declaration Mergine Meaning: Combine interfaces.
+
+//Declaration merging is supported by interfaces, not Type Aliases.
+
+
+
+/* 
+ype vs Interface
+This is the most important part of today's lesson.
+Feature	Type	Interface
+Keyword	type	interface
+Objects	Yes	Yes
+Primitive types	Yes	No
+Arrays	Yes	No
+Union (\|)	Yes	No
+Intersection (&)	Yes	No
+Declaration merging	No	Yes
+Extending	Yes	Yes
+Classes implement	Yes	Yes
+
+Simple rule to remember:
+- Use interface for object structures.
+- Use type for unions, primitives, arrays, and complex combinations.
+
+
+
+
+Extending Interfaces
+Meaning: Add properties.
+
+Extending means creating a new interface using the properties of an existing interface and adding new properties.
+
+We use the extends keyword.
+
+
+
+
+-> same for union as i did before using pipe undefined | string
+
+functions -> return void, or return number, or return string etc
+
+same for parameters, same ?. optional and also default parameters can be used in the functions as well
+same as named parameters can be used in the functions as well
+{dividend, divisor}: {dividend: number, divisor: number} => number
+
+rest operator -> ...args: number[] => number
+
+
+
+
+If no parameter type is defined, TypeScript will default to using any, unless additional type information is available as shown in the Default Parameters and Type Alias sections below.
+
+*/
