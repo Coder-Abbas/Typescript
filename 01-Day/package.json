@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc",
     "dev:ts": "tsc --watch",
-    "dev": "nodemon dist/basics.js"
+    "dev": "nodemon dist/Array.js"
   },
   "keywords": [],
   "author": "",
